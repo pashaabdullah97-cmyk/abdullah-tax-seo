@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:19:56.331Z",
+  "generatedAt": "2026-11-30T09:03:09.234Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-11-30",
@@ -9,58 +9,52 @@
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "UK",
+    "jurisdiction": "New Zealand",
     "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "UK HMRC SA100 Self Assessment and CT600 Corporation Tax guide",
-    "searchQuery": "UK HMRC SA100 Self Assessment CT600 Corporation Tax deadlines compliance",
-    "audience": "UK sole traders, directors, and limited companies",
+    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
+    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
+    "audience": "New Zealand individuals, contractors, and companies",
     "dateIso": "2026-11-30",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Self Assessment tax returns: Deadlines",
-      "link": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
-      "snippet": "You must tell HMRC by 5 October if you need to complete a tax return for the previous year and you have either: not sent a tax return before; registered before ..."
+      "title": "Income tax : New notice from IRD Details",
+      "link": "https://www.facebook.com/AzzamAmeenSL/posts/income-tax-new-notice-from-irddetails-httpsbitly43q7c6p/824701155680818/",
+      "snippet": "If you have paid too much tax during the year and are due a refund, the refund will be directly deposited into your bank account. To get refunds ..."
     },
     {
       "rank": 2,
-      "title": "Small Company Deadline Calendar: Accounts, CT600 and SA",
-      "link": "https://www.taxoptimiser.co.uk/blog/post/small-company-and-self-assessment-deadline-calendar",
-      "snippet": "Corporation Tax is usually due 9 months and 1 day after your accounting period ends, before the CT600 return, which is due after 12 months."
+      "title": "New Zealand Updates Guidance On Shortfall Penalties",
+      "link": "https://www.vitallaw.com/news/new-zealand-updates-guidance-on-shortfall-penalties/gdn01171185",
+      "snippet": "New Zealand's Inland Revenue Department has launched a consultation on newly updated and replaced interpretation statements on the shortfall ..."
     },
     {
       "rank": 3,
-      "title": "When Is CT600 Due? CT600 & Self Assessment Deadlines 2026",
-      "link": "https://bluemarkadvisory.com/blog/self-assessment-and-ct600-deadlines/",
-      "snippet": "CT600 is due 12 months after your year-end; tax is due 9 months and 1 day after. See the 2026/27 Self Assessment dates and the new £200 late ..."
+      "title": "https://www.taxpolicy.ird.govt.nz/sitecore/service...",
+      "link": "https://www.taxpolicy.ird.govt.nz/sitecore/service/notfound.aspx?item=web%3A%7B299CCBDB-06C5-4747-B000-FEC05F53AB42%7D%40en",
+      "snippet": "No information is available for this page."
     },
     {
       "rank": 4,
-      "title": "Corporation Tax Deadlines UK: Payment & CT600 Dates",
-      "link": "https://shreemaccountants.co.uk/corporation-tax-deadlines/",
-      "snippet": "corporation tax deadlines is due 9months. The CT600 filing deadline will be 31 March 2028 … 1 Day Late: £200 3months late: Compliance Guide for Pharmacy"
+      "title": "Snapshot of recent developments | Deloitte New Zealand",
+      "link": "https://www.deloitte.com/nz/en/services/tax/perspectives/july-2024-snapshot-of-recent-developments.html",
+      "snippet": "On 4 June 2024, Inland Revenue announced they will be pausing the processing of early IR3, IR3NR, and automatic assessments of the 2025 tax year ..."
     },
     {
       "rank": 5,
-      "title": "Self Assessment Deadlines: Key Dates Explained",
-      "link": "https://tinytax.co.uk/guides/self-assessment-deadlines",
-      "snippet": "The key Self Assessment deadlines: 31 October for paper returns, 31 January for online returns and tax payment."
+      "title": "The New Zealand tax system is currently undergoing massive change as it addresses ...",
+      "link": "https://www.facebook.com/irlegal.lawyer.nz/posts/the-new-zealand-tax-system-is-currently-undergoing-massive-change-as-it-addresse/2781513835408136/",
+      "snippet": "The New Zealand tax system is currently undergoing massive change as it addresses new OECD- recommended BEPS reforms to international tax (in ..."
     }
   ],
   "peopleAlsoAsk": [
-    "What is the deadline for self-assessment tax return in the UK?",
-    "What is the deadline to submit a Corporation Tax return in the UK?",
-    "How long do I have to submit my CT600?",
-    "How to submit CT600 to HMRC?"
+    "What is the end of the tax year in NZ?",
+    "What is a GST input tax credit?",
+    "How to calculate income tax return in NZ?",
+    "At what income do you have to pay GST?"
   ],
-  "relatedKeywords": [
-    "When do I submit my tax return for 25 26",
-    "Corporation Tax payment deadline UK",
-    "Tax year dates 24 25 UK",
-    "Limited company tax return deadline",
-    "When does the tax year start and end UK"
-  ],
-  "publishedPostPath": "posts/uk-hmrc-sa100-ct600-corporation-tax-guide.md"
+  "relatedKeywords": [],
+  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-income-tax-and-gst-filing-guide.md"
 }
