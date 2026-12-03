@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-01T05:53:44.075Z",
+  "generatedAt": "2026-12-03T10:25:17.826Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "New Zealand",
+    "jurisdiction": "USA",
     "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
-    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
-    "audience": "New Zealand individuals, contractors, and companies",
-    "dateIso": "2026-12-01",
+    "keyword": "Form 1040-NR non-resident alien US tax return checklist",
+    "searchQuery": "Form 1040-NR non-resident alien US tax return filing checklist deadlines",
+    "audience": "Non-resident individuals with US source income",
+    "dateIso": "2026-12-03",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Individual income tax return - IR3",
-      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3",
-      "snippet": "File an IR3 if you have income that is not yet taxed. The tax year is from 1 April to 31 March. AIM instalments are due if you file GST monthly ..."
+      "title": "U.S. Tax Guide for Aliens",
+      "link": "https://www.odu.edu/sites/default/files/documents/p519-irs-resource.pdf",
+      "snippet": "The due date for filing the return and paying any tax due is April 15 of the year following the year for which you are fil- ing a return"
     },
     {
       "rank": 2,
-      "title": "Individual income tax return guide",
-      "link": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1---ir99/ir3g/ir3g-2025.pdf?modified=20260326041116",
-      "snippet": "Situations requiring an IR3 return include: • You left or arrived in New Zealand part-way through the year and earned more than $200 of other."
+      "title": "Who Must File Form 1040-NR? - Chirino USA",
+      "link": "https://chirinousa.com/answers/who-must-file-form-1040nr",
+      "snippet": "Short answer. Usually, a nonresident alien must file Form 1040-NR if engaged in a U.S. trade or business during the year, subject to specific exceptions."
     },
     {
       "rank": 3,
-      "title": "Your Guide to Tax Return NZ: Simplify Your Annual Filing",
-      "link": "https://poriruatax.co.nz/blogs/news/tax-return-nz",
-      "snippet": "We prepare IR3, IR4 & GST returns for individuals, Inland Revenue (IRD) provides automatic assessments for some people, others must complete a ..."
+      "title": "1040-NR to 1040 filing timeline : r/tax",
+      "link": "https://www.reddit.com/r/tax/comments/16ym2lm/1040nr_to_1040_filing_timeline/",
+      "snippet": "1040-NR to 1040 filing timeline. This is to know whether I should file 1040 or 1040-NR for 2022 tax return. the deadline is October 16, 2023."
     },
     {
       "rank": 4,
-      "title": "Individual Tax Return (IR3) NZ | Easy, Proven Fixed-Fee Tax Help - Tax Doctor",
-      "link": "https://taxdoctor.co.nz/individual-tax-return-ir3/",
-      "snippet": "NZ businesses must file each year (IR4), GST returns, software and support in one fixed monthly fee."
+      "title": "Form 1040NR - U.S. Non-resident alien individual income tax return",
+      "link": "https://es-cpas.com/us-income-tax/form-1040nr-u-s-non-resident-alien-individual-income-tax-return/",
+      "snippet": "The filing deadline is June 15th of the year following the end of the tax year. Separate 1040NRs must be filed for each Canadian co-owner, and ..."
     },
     {
       "rank": 5,
-      "title": "How to File Income Tax Return (IR3)",
-      "link": "https://www.soloapp.nz/how-to-file-income-tax-return/",
-      "snippet": "File your income tax return by 7th July and pay any outstanding tax to the IRD by 7th February of the following year."
+      "title": "I submitted my return but I need 1040-NR which is not provided. What will be the steps to obtain it? | Community - TurboTax Support",
+      "link": "https://ttlc.intuit.com/community/fid-7/tid-479659",
+      "snippet": "No text available"
     }
   ],
   "peopleAlsoAsk": [
-    "What is an IR3 in New Zealand?",
-    "How to file a GST return in NZ?",
-    "How does a tax return work in New Zealand?",
-    "Who needs to file a tax return in NZ?"
+    "Does a non-resident have to file a US tax return?",
+    "When can I submit my 2026 income tax return?",
+    "Is the deadline for filing income tax returns extended?",
+    "Did the IRS extend the tax deadline for 2026?"
   ],
   "relatedKeywords": [],
-  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-and-gst-filing-guide.md"
+  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-us-tax-return-checklist.md"
 }
