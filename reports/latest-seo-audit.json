@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:25:17.826Z",
+  "generatedAt": "2026-12-03T10:39:54.847Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-03",
@@ -20,41 +20,47 @@
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "U.S. Tax Guide for Aliens",
-      "link": "https://www.odu.edu/sites/default/files/documents/p519-irs-resource.pdf",
-      "snippet": "The due date for filing the return and paying any tax due is April 15 of the year following the year for which you are fil- ing a return"
+      "title": "Instructions for Form 1040-NR (2025)",
+      "link": "https://www.irs.gov/instructions/i1040nr",
+      "snippet": "Instructions for Form 1040-NR (2025). U.S. Nonresident Alien Income Tax Return. Section references are to the Internal Revenue Code unless otherwise noted."
     },
     {
       "rank": 2,
-      "title": "Who Must File Form 1040-NR? - Chirino USA",
-      "link": "https://chirinousa.com/answers/who-must-file-form-1040nr",
-      "snippet": "Short answer. Usually, a nonresident alien must file Form 1040-NR if engaged in a U.S. trade or business during the year, subject to specific exceptions."
+      "title": "Taxation of nonresident aliens | Internal Revenue Service",
+      "link": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens",
+      "snippet": "For a person filing using a calendar year this is generally June 15. File Form 1040-NR at the address shown in the instructions for Form 1040-NR ..."
     },
     {
       "rank": 3,
-      "title": "1040-NR to 1040 filing timeline : r/tax",
-      "link": "https://www.reddit.com/r/tax/comments/16ym2lm/1040nr_to_1040_filing_timeline/",
-      "snippet": "1040-NR to 1040 filing timeline. This is to know whether I should file 1040 or 1040-NR for 2022 tax return. the deadline is October 16, 2023."
+      "title": "Form 1040-NR guide for nonresident aliens",
+      "link": "https://www.taxesforexpats.com/articles/non-us-citizens/form-1040-nr.html",
+      "snippet": "The 1040-NR due date for a 2025 calendar-year return. April 15, 2026 – if you received US wages subject to income tax withholding, June 15, ..."
     },
     {
       "rank": 4,
-      "title": "Form 1040NR - U.S. Non-resident alien individual income tax return",
-      "link": "https://es-cpas.com/us-income-tax/form-1040nr-u-s-non-resident-alien-individual-income-tax-return/",
-      "snippet": "The filing deadline is June 15th of the year following the end of the tax year. Separate 1040NRs must be filed for each Canadian co-owner, and ..."
+      "title": "About Form 1040-NR, U.S. Nonresident Alien Income Tax Return",
+      "link": "https://www.irs.gov/forms-pubs/about-form-1040-nr",
+      "snippet": "You may need to file Form 1040-NR if you: Were a nonresident alien engaged in a trade or business in the United States."
     },
     {
       "rank": 5,
-      "title": "I submitted my return but I need 1040-NR which is not provided. What will be the steps to obtain it? | Community - TurboTax Support",
-      "link": "https://ttlc.intuit.com/community/fid-7/tid-479659",
-      "snippet": "No text available"
+      "title": "Nonresident Alien Federal Tax Return",
+      "link": "https://vpf.mit.edu/by-topic/tax-filing/nonresident-alien-federal-tax-return",
+      "snippet": "The IRS individual income tax filing deadline (including Form 1040-NR with 8843) is April 15. If April 15 falls on a weekend or holiday (including Patriot's Day ..."
     }
   ],
   "peopleAlsoAsk": [
-    "Does a non-resident have to file a US tax return?",
-    "When can I submit my 2026 income tax return?",
-    "Is the deadline for filing income tax returns extended?",
-    "Did the IRS extend the tax deadline for 2026?"
+    "Who is required to file 1040NR?",
+    "What is the deadline for non-residents to file their US taxes?",
+    "Does everyone get a $3,000 tax refund?",
+    "What is the extended due date for form 1040NR?"
   ],
-  "relatedKeywords": [],
-  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-us-tax-return-checklist.md"
+  "relatedKeywords": [
+    "Form 1040-NR instructions 2025",
+    "Form 1040-NR 2023",
+    "Form 1040-NR 2024",
+    "Form 1040NR PDF",
+    "Non resident alien tax filing"
+  ],
+  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-taxes.md"
 }
