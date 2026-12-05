@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:52:38.421Z",
+  "generatedAt": "2026-12-05T10:14:51.070Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-05",
@@ -20,21 +20,21 @@
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "About Form 1065, U.S. Return of Partnership Income",
-      "link": "https://www.irs.gov/forms-pubs/about-form-1065",
-      "snippet": "K-2 & K-3 are new for tax year 2021. They are extensions of Schedule K and are used to report items of international tax relevance from the ..."
+      "title": "Partnership Instructions for Schedules K-2 and K-3 (Form 1065) (2025)",
+      "link": "https://www.irs.gov/instructions/i1065s23",
+      "snippet": "... Schedule K-1, if the partnership meets the following four conditions. The partnership's total receipts for the tax year were less than $250,000. The ..."
     },
     {
       "rank": 2,
-      "title": "2025 Instructions for Form 1065",
-      "link": "https://www.irs.gov/pub/irs-pdf/i1065.pdf",
-      "snippet": "Schedules K and K-1, line 20, code AR. Line 20, code AR, has been updated to notify partnerships that an employee identification number (EIN) will be required ..."
+      "title": "Form 1065, Schedules K-2 and K-3 filing requirements",
+      "link": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1065-schedules-k-2-and-k-3-filing-requirements",
+      "snippet": "However, the partnership is required to provide the tax year 2024 Schedule K-3, completed with the requested information, to the requesting ..."
     },
     {
       "rank": 3,
-      "title": "Form 1065: Partnership Tax Return - TurboTax Tax Tips & Videos - Intuit",
-      "link": "https://turbotax.intuit.com/tax-tips/irs-tax-forms/what-is-form-1065/L5UpOREHb",
-      "snippet": "Form 1065 to prepare Schedule K-1s (and Schedule K-3s, if needed) to pass through income and losses to partners. Form 1065 is due by the 15th ..."
+      "title": "About Form 1065, U.S. Return of Partnership Income",
+      "link": "https://www.irs.gov/forms-pubs/about-form-1065",
+      "snippet": "K-2 & K-3 are new for tax year 2021. They are extensions of Schedule K and are used to report items of international tax relevance from the ..."
     },
     {
       "rank": 4,
@@ -44,23 +44,23 @@
     },
     {
       "rank": 5,
-      "title": "2024 Partnership Instructions for Schedules K-2 and K-3 (Form 1065)",
-      "link": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=148266901",
-      "snippet": "The penalties that apply to Form 1065 and Schedule K-1 apply to. Schedules K-2 and K-3, respectively. See Penalties in the. Instructions for ..."
+      "title": "Form 1065 and Schedule K-1: Partnership Returns Explained - Polaris Tax Services",
+      "link": "https://www.plrstax.com/blogs/us-form-1065-partnership-return",
+      "snippet": "The partnership files Form 1065, an information return that calculates the business's income and splits it among the partners on Schedule K-1."
     }
   ],
   "peopleAlsoAsk": [
     "Who is required to file K-2 and K-3?",
     "What is the difference between schedule K-2 and K-3?",
-    "What are the filing requirements for form 1065?",
-    "Do I need to file Schedule K-1 with form 1065?"
+    "Do I need to file Schedule K-1 with form 1065?",
+    "What is the difference between Schedule K-1 and K-3 tax forms?"
   ],
   "relatedKeywords": [
+    "Form 1065, Schedule K-2",
     "Form 1065, Schedule K-2 pdf",
-    "Form 1065 (Schedule K-1)",
-    "2025 Form 1065 (Schedule K-1)",
-    "Form 1065 instructions",
-    "Form 1065 Schedule K-1 instructions"
+    "Partnership instructions for Schedules K-2 and K-3 (Form 1065)",
+    "Schedule K-2, instructions PDF",
+    "Schedule K-3 (Form 1065)"
   ],
-  "publishedPostPath": "posts/form-1065-schedules-k-2-k-3-guide.md"
+  "publishedPostPath": "posts/form-1065-and-k2-k3-tax-guide.md"
 }
