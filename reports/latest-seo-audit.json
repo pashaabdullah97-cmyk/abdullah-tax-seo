@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T10:39:54.847Z",
+  "generatedAt": "2026-12-05T08:49:59.052Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-03",
+    "date": "2026-12-05",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
@@ -10,57 +10,57 @@
   },
   "targetTopic": {
     "jurisdiction": "USA",
-    "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "Form 1040-NR non-resident alien US tax return checklist",
-    "searchQuery": "Form 1040-NR non-resident alien US tax return filing checklist deadlines",
-    "audience": "Non-resident individuals with US source income",
-    "dateIso": "2026-12-03",
+    "serviceUrl": "https://abdullahtax.com/business-tax",
+    "keyword": "Form 1065 partnership tax return and K-2 K-3 international schedules",
+    "searchQuery": "Form 1065 partnership tax return Schedule K-1 K-2 K-3 requirements",
+    "audience": "Multi-member US LLCs and partnerships",
+    "dateIso": "2026-12-05",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Instructions for Form 1040-NR (2025)",
-      "link": "https://www.irs.gov/instructions/i1040nr",
-      "snippet": "Instructions for Form 1040-NR (2025). U.S. Nonresident Alien Income Tax Return. Section references are to the Internal Revenue Code unless otherwise noted."
+      "title": "About Form 1065, U.S. Return of Partnership Income",
+      "link": "https://www.irs.gov/forms-pubs/about-form-1065",
+      "snippet": "Information about Form 1065, U.S. Return of Partnership Income, including recent updates, related forms and instructions on how to file."
     },
     {
       "rank": 2,
-      "title": "Taxation of nonresident aliens | Internal Revenue Service",
-      "link": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens",
-      "snippet": "For a person filing using a calendar year this is generally June 15. File Form 1040-NR at the address shown in the instructions for Form 1040-NR ..."
+      "title": "2025 Instructions for Form 1065",
+      "link": "https://www.irs.gov/pub/irs-pdf/i1065.pdf",
+      "snippet": "Schedules K and K-1, line 20, code AR. Line 20, code AR, has been updated to notify partnerships that an employee identification number (EIN) will be required ..."
     },
     {
       "rank": 3,
-      "title": "Form 1040-NR guide for nonresident aliens",
-      "link": "https://www.taxesforexpats.com/articles/non-us-citizens/form-1040-nr.html",
-      "snippet": "The 1040-NR due date for a 2025 calendar-year return. April 15, 2026 – if you received US wages subject to income tax withholding, June 15, ..."
+      "title": "Form 1065: Partnership Tax Return - TurboTax Tax Tips & Videos - Intuit",
+      "link": "https://turbotax.intuit.com/tax-tips/irs-tax-forms/what-is-form-1065/L5UpOREHb",
+      "snippet": "Partnerships use this form to prepare Schedule K-1s for each partner to pass through all income and deductions to owners. Who is required to ..."
     },
     {
       "rank": 4,
-      "title": "About Form 1040-NR, U.S. Nonresident Alien Income Tax Return",
-      "link": "https://www.irs.gov/forms-pubs/about-form-1040-nr",
-      "snippet": "You may need to file Form 1040-NR if you: Were a nonresident alien engaged in a trade or business in the United States."
+      "title": "Form 1065 Instructions 2026: Complete Partnership Tax Filing Guide",
+      "link": "https://www.sdocpa.com/form-1065-instructions-guide/",
+      "snippet": "Important: Schedule K-1 Box L must report capital accounts using the tax basis method. This became mandatory and helps IRS matching. Required ..."
     },
     {
       "rank": 5,
-      "title": "Nonresident Alien Federal Tax Return",
-      "link": "https://vpf.mit.edu/by-topic/tax-filing/nonresident-alien-federal-tax-return",
-      "snippet": "The IRS individual income tax filing deadline (including Form 1040-NR with 8843) is April 15. If April 15 falls on a weekend or holiday (including Patriot's Day ..."
+      "title": "IRS Updates FAQ on Schedules K-2, K-3",
+      "link": "https://www.taxnotes.com/research/federal/other-documents/other-irs-documents/irs-updates-faq-on-schedules-k-2-k-3/7dfgb",
+      "snippet": "In general, the partnership or S corporation must complete the Schedules K-2 and K-3, Parts II and III because the source of certain gross ..."
     }
   ],
   "peopleAlsoAsk": [
-    "Who is required to file 1040NR?",
-    "What is the deadline for non-residents to file their US taxes?",
-    "Does everyone get a $3,000 tax refund?",
-    "What is the extended due date for form 1040NR?"
+    "Who is required to file K-2 and K-3?",
+    "What is the difference between schedule K-2 and K-3?",
+    "What is the difference between Schedule K-1 and K-3 tax forms?",
+    "Do I need to file Schedule K-1 with form 1065?"
   ],
   "relatedKeywords": [
-    "Form 1040-NR instructions 2025",
-    "Form 1040-NR 2023",
-    "Form 1040-NR 2024",
-    "Form 1040NR PDF",
-    "Non resident alien tax filing"
+    "Form 1065, Schedule K-2",
+    "Form 1065, Schedule K-2 pdf",
+    "Form 1065 (Schedule K-1)",
+    "2025 Form 1065 (Schedule K-1)",
+    "Form 1065 instructions"
   ],
-  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-taxes.md"
+  "publishedPostPath": "posts/form-1065-schedules-k-2-k-3-guide-for-us-llcs.md"
 }
