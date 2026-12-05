@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:49:59.052Z",
+  "generatedAt": "2026-12-05T08:52:38.421Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-05",
@@ -22,7 +22,7 @@
       "rank": 1,
       "title": "About Form 1065, U.S. Return of Partnership Income",
       "link": "https://www.irs.gov/forms-pubs/about-form-1065",
-      "snippet": "Information about Form 1065, U.S. Return of Partnership Income, including recent updates, related forms and instructions on how to file."
+      "snippet": "K-2 & K-3 are new for tax year 2021. They are extensions of Schedule K and are used to report items of international tax relevance from the ..."
     },
     {
       "rank": 2,
@@ -34,33 +34,33 @@
       "rank": 3,
       "title": "Form 1065: Partnership Tax Return - TurboTax Tax Tips & Videos - Intuit",
       "link": "https://turbotax.intuit.com/tax-tips/irs-tax-forms/what-is-form-1065/L5UpOREHb",
-      "snippet": "Partnerships use this form to prepare Schedule K-1s for each partner to pass through all income and deductions to owners. Who is required to ..."
+      "snippet": "Form 1065 to prepare Schedule K-1s (and Schedule K-3s, if needed) to pass through income and losses to partners. Form 1065 is due by the 15th ..."
     },
     {
       "rank": 4,
-      "title": "Form 1065 Instructions 2026: Complete Partnership Tax Filing Guide",
-      "link": "https://www.sdocpa.com/form-1065-instructions-guide/",
-      "snippet": "Important: Schedule K-1 Box L must report capital accounts using the tax basis method. This became mandatory and helps IRS matching. Required ..."
+      "title": "1065 Schedule K-2 and K-3 – Domestic Filing Exception",
+      "link": "https://support.taxact.com/support/25921/1065-schedule-k-2-and-k-3-domestic-filing-exception",
+      "snippet": "Per the IRS instructions, a domestic partnership does not need to complete and file with the IRS Schedules K-2 and K-3 or furnish to the partner(s) their ..."
     },
     {
       "rank": 5,
-      "title": "IRS Updates FAQ on Schedules K-2, K-3",
-      "link": "https://www.taxnotes.com/research/federal/other-documents/other-irs-documents/irs-updates-faq-on-schedules-k-2-k-3/7dfgb",
-      "snippet": "In general, the partnership or S corporation must complete the Schedules K-2 and K-3, Parts II and III because the source of certain gross ..."
+      "title": "2024 Partnership Instructions for Schedules K-2 and K-3 (Form 1065)",
+      "link": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=148266901",
+      "snippet": "The penalties that apply to Form 1065 and Schedule K-1 apply to. Schedules K-2 and K-3, respectively. See Penalties in the. Instructions for ..."
     }
   ],
   "peopleAlsoAsk": [
     "Who is required to file K-2 and K-3?",
     "What is the difference between schedule K-2 and K-3?",
-    "What is the difference between Schedule K-1 and K-3 tax forms?",
+    "What are the filing requirements for form 1065?",
     "Do I need to file Schedule K-1 with form 1065?"
   ],
   "relatedKeywords": [
-    "Form 1065, Schedule K-2",
     "Form 1065, Schedule K-2 pdf",
     "Form 1065 (Schedule K-1)",
     "2025 Form 1065 (Schedule K-1)",
-    "Form 1065 instructions"
+    "Form 1065 instructions",
+    "Form 1065 Schedule K-1 instructions"
   ],
-  "publishedPostPath": "posts/form-1065-schedules-k-2-k-3-guide-for-us-llcs.md"
+  "publishedPostPath": "posts/form-1065-schedules-k-2-k-3-guide.md"
 }
