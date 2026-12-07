@@ -1,66 +1,60 @@
 {
-  "generatedAt": "2026-12-05T10:14:51.070Z",
+  "generatedAt": "2026-12-07T07:32:42.437Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "USA",
-    "serviceUrl": "https://abdullahtax.com/business-tax",
-    "keyword": "Form 1065 partnership tax return and K-2 K-3 international schedules",
-    "searchQuery": "Form 1065 partnership tax return Schedule K-1 K-2 K-3 requirements",
-    "audience": "Multi-member US LLCs and partnerships",
-    "dateIso": "2026-12-05",
+    "jurisdiction": "New Zealand",
+    "serviceUrl": "https://abdullahtax.com/",
+    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
+    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
+    "audience": "New Zealand individuals, contractors, and companies",
+    "dateIso": "2026-12-07",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Partnership Instructions for Schedules K-2 and K-3 (Form 1065) (2025)",
-      "link": "https://www.irs.gov/instructions/i1065s23",
-      "snippet": "... Schedule K-1, if the partnership meets the following four conditions. The partnership's total receipts for the tax year were less than $250,000. The ..."
+      "title": "IRD Compliance Essentials for NZ Businesses",
+      "link": "https://pas2008.co.nz/blog/ird-compliance-essentials-for-nz-businesses",
+      "snippet": "All businesses must file income tax returns annually. GST: Businesses with a turnover exceeding NZD 60,000 must register for GST. GST Returns: Due on the 28th ..."
     },
     {
       "rank": 2,
-      "title": "Form 1065, Schedules K-2 and K-3 filing requirements",
-      "link": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1065-schedules-k-2-and-k-3-filing-requirements",
-      "snippet": "However, the partnership is required to provide the tax year 2024 Schedule K-3, completed with the requested information, to the requesting ..."
+      "title": "IRD Letter Explained: 9 Important Things Every NZ Taxpayer Must Know (2026)",
+      "link": "https://irdguru.co.nz/ird-letter-explained/",
+      "snippet": "Business owners may receive letters regarding GST returns, PAYE obligations, payroll reporting, employer deductions, or filing requirements."
     },
     {
       "rank": 3,
-      "title": "About Form 1065, U.S. Return of Partnership Income",
-      "link": "https://www.irs.gov/forms-pubs/about-form-1065",
-      "snippet": "K-2 & K-3 are new for tax year 2021. They are extensions of Schedule K and are used to report items of international tax relevance from the ..."
+      "title": "Registering Your NZ Business for GST with the IRD? Read This Before You Apply",
+      "link": "https://www.linkedin.com/pulse/registering-your-nz-business-gst-ird-read-before-you-hussain-fcca-7vrne",
+      "snippet": "you get 3 choices: Monthly Two-monthly; or Six-monthly. If your annual revenue exceeds $500,000, you generally cannot file six-monthly. with: ..."
     },
     {
       "rank": 4,
-      "title": "1065 Schedule K-2 and K-3 – Domestic Filing Exception",
-      "link": "https://support.taxact.com/support/25921/1065-schedule-k-2-and-k-3-domestic-filing-exception",
-      "snippet": "Per the IRS instructions, a domestic partnership does not need to complete and file with the IRS Schedules K-2 and K-3 or furnish to the partner(s) their ..."
+      "title": "What are the key IRD tax deadlines NZ businesses need to know?",
+      "link": "https://www.youtube.com/watch?v=jxMtHNKTo_E",
+      "snippet": "In this video, we break down: -GST filing deadlines -PAYE reporting obligations -Income tax return due dates Provisional tax requirements"
     },
     {
       "rank": 5,
-      "title": "Form 1065 and Schedule K-1: Partnership Returns Explained - Polaris Tax Services",
-      "link": "https://www.plrstax.com/blogs/us-form-1065-partnership-return",
-      "snippet": "The partnership files Form 1065, an information return that calculates the business's income and splits it among the partners on Schedule K-1."
+      "title": "IR3 Individual Tax Return Guide 2017 | PDF | Dividend | Pension",
+      "link": "https://www.scribd.com/document/433786967/NZ-Tax-Individual",
+      "snippet": "Taxpayers must file an IR3 return if they received income other than just salary/wages, interest or dividends. This includes self-employed income,"
     }
   ],
   "peopleAlsoAsk": [
-    "Who is required to file K-2 and K-3?",
-    "What is the difference between schedule K-2 and K-3?",
-    "Do I need to file Schedule K-1 with form 1065?",
-    "What is the difference between Schedule K-1 and K-3 tax forms?"
+    "When should I file my tax return in NZ?",
+    "Who are the persons required to file an income tax return?",
+    "What is the deadline for filing a GST return?",
+    "Do I have to pay GST if I earn under $75000?"
   ],
-  "relatedKeywords": [
-    "Form 1065, Schedule K-2",
-    "Form 1065, Schedule K-2 pdf",
-    "Partnership instructions for Schedules K-2 and K-3 (Form 1065)",
-    "Schedule K-2, instructions PDF",
-    "Schedule K-3 (Form 1065)"
-  ],
-  "publishedPostPath": "posts/form-1065-and-k2-k3-tax-guide.md"
+  "relatedKeywords": [],
+  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-income-tax-and-gst-filing-guide.md"
 }
