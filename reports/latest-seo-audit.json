@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:48:46.005Z",
+  "generatedAt": "2026-12-08T09:03:03.911Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-08",
@@ -20,21 +20,21 @@
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "How to record total revenue with Stripe and QuickBooks Online for small e-commerce",
+      "title": "How to record total revenue with Stripe and QuickBooks Online for small e- ...",
       "link": "https://www.facebook.com/groups/108590686145810/posts/2943311159340401/",
       "snippet": "Reconciling Stripe transactions in QuickBooks Online involves a few steps to ensure that your accounting records match your Stripe account ..."
     },
     {
       "rank": 2,
-      "title": "How do you reconcile Stripe with accounting software?",
-      "link": "https://www.reddit.com/r/stripe/comments/1qdfnsi/how_do_you_reconcile_stripe_with_accounting/",
-      "snippet": "I get a payout for $2,247. I go into Stripe, I see like 60 transactions that make up that payout. Fees taken out, a refund in there somewhere, one chargeback ..."
-    },
-    {
-      "rank": 3,
       "title": "How to Reconcile Stripe Payments In Quickbooks Online - Coefficient.io",
       "link": "https://coefficient.io/quickbooks/how-to-reconcile-stripe-payments-in-quickbooks-online",
       "snippet": "Step 1: Create Folders to Save Out Quickbooks Online and Stripe Reports · Step 2: Download Stripe Reports · Step 3: Connect Stripe to Quickbooks."
+    },
+    {
+      "rank": 3,
+      "title": "How do you reconcile Stripe with accounting software?",
+      "link": "https://www.reddit.com/r/stripe/comments/1qdfnsi/how_do_you_reconcile_stripe_with_accounting/",
+      "snippet": "I get a payout for $2,247. I go into Stripe, I see like 60 transactions that make up that payout. Fees taken out, a refund in there somewhere, one chargeback ..."
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
     },
     {
       "rank": 5,
-      "title": "Stripe QuickBooks Integration: How to Connect (2026)",
-      "link": "https://www.activepieces.com/blog/stripe-quickbooks-integration-how-to-connect-2026",
-      "snippet": "Stripe Xero integration is fastest with the official app for standard reconciliation. Determine if custom workflows suit your additional needs."
+      "title": "Integrating Payments into Accounting Software: A Simple Guide",
+      "link": "https://www.hubifi.com/blog/stripe-accounting-software",
+      "snippet": "Automate accounting with integrated payments. Sync Stripe with QuickBooks, Xero & more for accurate, real-time financials. Streamline your business today!"
     }
   ],
   "peopleAlsoAsk": [
@@ -56,5 +56,5 @@
     "What are three benefits of using QuickBooks Online?"
   ],
   "relatedKeywords": [],
-  "publishedPostPath": "posts/quickbooks-online-xero-stripe-payoneer-reconciliation-guide.md"
+  "publishedPostPath": "posts/quickbooks-online-xero-stripe-payoneer-multi-currency-reconciliation.md"
 }
