@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-07T09:02:51.746Z",
+  "generatedAt": "2026-12-08T07:48:46.005Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "New Zealand",
-    "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
-    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
-    "audience": "New Zealand individuals, contractors, and companies",
-    "dateIso": "2026-12-07",
+    "jurisdiction": "Global Bookkeeping",
+    "serviceUrl": "https://abdullahtax.com/resources",
+    "keyword": "QuickBooks Online and Xero catch-up bookkeeping for Stripe Payoneer Wise",
+    "searchQuery": "QuickBooks Online Xero catch up bookkeeping Stripe Payoneer Wise reconciliation",
+    "audience": "E-commerce and remote businesses needing audit-ready books",
+    "dateIso": "2026-12-08",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Individual income tax return - IR3",
-      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3",
-      "snippet": "You need to send us your completed return by 7 July unless you have a tax agent or an extension of time. Getting more time to file your return."
+      "title": "How to record total revenue with Stripe and QuickBooks Online for small e-commerce",
+      "link": "https://www.facebook.com/groups/108590686145810/posts/2943311159340401/",
+      "snippet": "Reconciling Stripe transactions in QuickBooks Online involves a few steps to ensure that your accounting records match your Stripe account ..."
     },
     {
       "rank": 2,
-      "title": "Individual income tax return guide",
-      "link": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1---ir99/ir3g/ir3g-2025.pdf?modified=20260326041116",
-      "snippet": "Situations requiring an IR3 return include: • You left or arrived in New Zealand part-way through the year and earned more than $200 of other."
+      "title": "How do you reconcile Stripe with accounting software?",
+      "link": "https://www.reddit.com/r/stripe/comments/1qdfnsi/how_do_you_reconcile_stripe_with_accounting/",
+      "snippet": "I get a payout for $2,247. I go into Stripe, I see like 60 transactions that make up that payout. Fees taken out, a refund in there somewhere, one chargeback ..."
     },
     {
       "rank": 3,
-      "title": "Individual Tax Return (IR3) NZ | Easy, Proven Fixed-Fee Tax Help",
-      "link": "https://taxdoctor.co.nz/individual-tax-return-ir3/",
-      "snippet": "In New Zealand, the return for someone with untaxed income is the IR3. Salary and wage earners usually get an automatic income tax assessment instead. What ..."
+      "title": "How to Reconcile Stripe Payments In Quickbooks Online - Coefficient.io",
+      "link": "https://coefficient.io/quickbooks/how-to-reconcile-stripe-payments-in-quickbooks-online",
+      "snippet": "Step 1: Create Folders to Save Out Quickbooks Online and Stripe Reports · Step 2: Download Stripe Reports · Step 3: Connect Stripe to Quickbooks."
     },
     {
       "rank": 4,
-      "title": "How to File Income Tax Return (IR3)",
-      "link": "https://www.soloapp.nz/how-to-file-income-tax-return/",
-      "snippet": "File your income tax return by 7th July and pay any outstanding tax to the IRD by 7th February of the following year. The amount of tax you pay ..."
+      "title": "Best Stripe Reconciliation Tools for QuickBooks in 2026",
+      "link": "https://omniga.ai/blog/operators/finance-os/solutions/best-stripe-reconciliation-tools-quickbooks",
+      "snippet": "Compare the best Stripe reconciliation tools for QuickBooks in 2026, including Omniga, native QBO workflows, and third-party connectors."
     },
     {
       "rank": 5,
-      "title": "File a Companies income tax return - IR4",
-      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/income-tax-for-companies/file-a-companies-income-tax-return-ir4",
-      "snippet": "Select your income types. Enter the required information. Complete any additional forms that apply to your situation."
+      "title": "Stripe QuickBooks Integration: How to Connect (2026)",
+      "link": "https://www.activepieces.com/blog/stripe-quickbooks-integration-how-to-connect-2026",
+      "snippet": "Stripe Xero integration is fastest with the official app for standard reconciliation. Determine if custom workflows suit your additional needs."
     }
   ],
   "peopleAlsoAsk": [
-    "Who has to file an IR3 NZ?",
-    "What are the GST rules in New Zealand?",
-    "How to file GST return in IRD?",
-    "What are the due dates for GST returns in New Zealand?"
+    "Is Stripe or QuickBooks better?",
+    "Which software is used for bookkeeping?",
+    "How to resolve a discrepancy in cash reconciliation?",
+    "What are three benefits of using QuickBooks Online?"
   ],
   "relatedKeywords": [],
-  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-tax-guide.md"
+  "publishedPostPath": "posts/quickbooks-online-xero-stripe-payoneer-reconciliation-guide.md"
 }
