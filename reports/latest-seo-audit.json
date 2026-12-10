@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:56:57.168Z",
+  "generatedAt": "2026-12-10T09:03:42.133Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-10",
@@ -38,15 +38,15 @@
     },
     {
       "rank": 4,
-      "title": "Filing Taxes In The U.S. As A Nonresident? Here's What You'll Need",
-      "link": "https://j1summertaxback.com/what-documents-do-i-need-to-file-taxes-as-a-nonresident-in-the-u-s/",
-      "snippet": "April 15, 2025 – Federal tax return deadline for 2024 income March 15, 2025 – Deadline for employers. Nonresident Tax Filing Checklist Before filing, make sure ..."
-    },
-    {
-      "rank": 5,
       "title": "Form 1040NR | US Nonresident Aliens | Tax Returns | Filing Criteria | US Tax Experts | MAS",
       "link": "https://www.youtube.com/watch?v=jZWalRq_X1c",
       "snippet": "Along with Form 1040-NR, the non-resident aliens might also need to fill Schedule 1 for additional income or adjustment to incomes, Schedule OI ..."
+    },
+    {
+      "rank": 5,
+      "title": "Filing Taxes In The U.S. As A Nonresident? Here's What You'll Need",
+      "link": "https://j1summertaxback.com/what-documents-do-i-need-to-file-taxes-as-a-nonresident-in-the-u-s/",
+      "snippet": "April 15, 2025 – Federal tax return deadline for 2024 income March 15, 2025 – Deadline for employers. Nonresident Tax Filing Checklist Before filing, make sure ..."
     }
   ],
   "peopleAlsoAsk": [
@@ -56,5 +56,5 @@
     "Is the deadline for filing income tax returns extended?"
   ],
   "relatedKeywords": [],
-  "publishedPostPath": "posts/form-1040-nr-guide-filing-deadlines-rules.md"
+  "publishedPostPath": "posts/form-1040-nr-guide.md"
 }
