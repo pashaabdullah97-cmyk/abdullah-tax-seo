@@ -1,60 +1,66 @@
 {
-  "generatedAt": "2026-12-08T09:03:03.911Z",
+  "generatedAt": "2026-12-10T08:51:38.691Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "Global Bookkeeping",
-    "serviceUrl": "https://abdullahtax.com/resources",
-    "keyword": "QuickBooks Online and Xero catch-up bookkeeping for Stripe Payoneer Wise",
-    "searchQuery": "QuickBooks Online Xero catch up bookkeeping Stripe Payoneer Wise reconciliation",
-    "audience": "E-commerce and remote businesses needing audit-ready books",
-    "dateIso": "2026-12-08",
+    "jurisdiction": "USA",
+    "serviceUrl": "https://abdullahtax.com/",
+    "keyword": "Form 1040-NR non-resident alien US tax return checklist",
+    "searchQuery": "Form 1040-NR non-resident alien US tax return filing checklist deadlines",
+    "audience": "Non-resident individuals with US source income",
+    "dateIso": "2026-12-10",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "How to record total revenue with Stripe and QuickBooks Online for small e- ...",
-      "link": "https://www.facebook.com/groups/108590686145810/posts/2943311159340401/",
-      "snippet": "Reconciling Stripe transactions in QuickBooks Online involves a few steps to ensure that your accounting records match your Stripe account ..."
+      "title": "Instructions for Form 1040-NR (2025)",
+      "link": "https://www.irs.gov/instructions/i1040nr",
+      "snippet": "Instructions for Form 1040-NR (2025). U.S. Nonresident Alien Income Tax Return. Section references are to the Internal Revenue Code unless otherwise noted."
     },
     {
       "rank": 2,
-      "title": "How to Reconcile Stripe Payments In Quickbooks Online - Coefficient.io",
-      "link": "https://coefficient.io/quickbooks/how-to-reconcile-stripe-payments-in-quickbooks-online",
-      "snippet": "Step 1: Create Folders to Save Out Quickbooks Online and Stripe Reports · Step 2: Download Stripe Reports · Step 3: Connect Stripe to Quickbooks."
+      "title": "Taxation of nonresident aliens | Internal Revenue Service",
+      "link": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens",
+      "snippet": "For a person filing using a calendar year this is generally June 15. File Form 1040-NR at the address shown in the instructions for Form 1040-NR ..."
     },
     {
       "rank": 3,
-      "title": "How do you reconcile Stripe with accounting software?",
-      "link": "https://www.reddit.com/r/stripe/comments/1qdfnsi/how_do_you_reconcile_stripe_with_accounting/",
-      "snippet": "I get a payout for $2,247. I go into Stripe, I see like 60 transactions that make up that payout. Fees taken out, a refund in there somewhere, one chargeback ..."
+      "title": "Form 1040-NR guide for nonresident aliens",
+      "link": "https://www.taxesforexpats.com/articles/non-us-citizens/form-1040-nr.html",
+      "snippet": "The 1040-NR due date for a 2025 calendar-year return. April 15, 2026 – if you received US wages subject to income tax withholding, June 15, ..."
     },
     {
       "rank": 4,
-      "title": "Best Stripe Reconciliation Tools for QuickBooks in 2026",
-      "link": "https://omniga.ai/blog/operators/finance-os/solutions/best-stripe-reconciliation-tools-quickbooks",
-      "snippet": "Compare the best Stripe reconciliation tools for QuickBooks in 2026, including Omniga, native QBO workflows, and third-party connectors."
+      "title": "About Form 1040-NR, U.S. Nonresident Alien Income Tax Return",
+      "link": "https://www.irs.gov/forms-pubs/about-form-1040-nr",
+      "snippet": "You may need to file Form 1040-NR if you: Were a nonresident alien engaged in a trade or business in the United States."
     },
     {
       "rank": 5,
-      "title": "Integrating Payments into Accounting Software: A Simple Guide",
-      "link": "https://www.hubifi.com/blog/stripe-accounting-software",
-      "snippet": "Automate accounting with integrated payments. Sync Stripe with QuickBooks, Xero & more for accurate, real-time financials. Streamline your business today!"
+      "title": "Nonresident Alien Federal Tax Return",
+      "link": "https://vpf.mit.edu/by-topic/tax-filing/nonresident-alien-federal-tax-return",
+      "snippet": "The IRS individual income tax filing deadline (including Form 1040-NR with 8843) is April 15. If April 15 falls on a weekend or holiday (including Patriot's Day ..."
     }
   ],
   "peopleAlsoAsk": [
-    "Is Stripe or QuickBooks better?",
-    "Which software is used for bookkeeping?",
-    "How to resolve a discrepancy in cash reconciliation?",
-    "What are three benefits of using QuickBooks Online?"
+    "What is the deadline for non-residents to file their US taxes?",
+    "Who needs to file form 1040NR?",
+    "What is the extended due date for form 1040NR?",
+    "Does a non-resident alien need to file a tax return?"
   ],
-  "relatedKeywords": [],
-  "publishedPostPath": "posts/quickbooks-online-xero-stripe-payoneer-multi-currency-reconciliation.md"
+  "relatedKeywords": [
+    "Form 1040-NR instructions 2025",
+    "Form 1040-NR 2023",
+    "Form 1040-NR Schedule A",
+    "Form 1040-NR 2024",
+    "Non resident alien tax filing"
+  ],
+  "publishedPostPath": "posts/non-resident-alien-us-tax-return-checklist-2026.md"
 }
