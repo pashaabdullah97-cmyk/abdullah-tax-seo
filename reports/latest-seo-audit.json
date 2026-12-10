@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:59:33.730Z",
+  "generatedAt": "2026-12-10T19:12:43.746Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-10",
@@ -10,51 +10,51 @@
   },
   "targetTopic": {
     "jurisdiction": "USA",
-    "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "Form 1040-NR non-resident alien US tax return checklist",
-    "searchQuery": "Form 1040-NR non-resident alien US tax return filing checklist deadlines",
-    "audience": "Non-resident individuals with US source income",
+    "serviceUrl": "https://abdullahtax.com/business-tax",
+    "keyword": "Form 1120-S S Corporation tax return and Schedule K-1 guide",
+    "searchQuery": "Form 1120-S S Corp tax return Schedule K-1 reasonable compensation",
+    "audience": "US S-Corporation owners and small businesses",
     "dateIso": "2026-12-10",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "1040-NR to 1040 filing timeline : r/tax",
-      "link": "https://www.reddit.com/r/tax/comments/16ym2lm/1040nr_to_1040_filing_timeline/",
-      "snippet": "It's worth noting that I live in California and the deadline is October 16, 2023. So I'm already considered a U.S resident for tax purposes by ..."
+      "title": "Reasonable Compensation and S Corporations - baldwinaccountingcpa",
+      "link": "https://baldwinaccountingcpa.com/2018/10/21/reasonable-compensation-and-s-corporations/",
+      "snippet": "The instructions for Form 1120S (“U.S. Income Tax Return for an S Corporation”) be treated as wages to the extent the amounts are reasonable ..."
     },
     {
       "rank": 2,
-      "title": "Form 1040-NR Filing Rules for Foreign Individuals",
-      "link": "https://arora.law/inbound-tax-planning/post-entry-strategies/u-s-federal-tax-framework/compliance-business-individual/filing/filing-requirements-for-foreign-individuals/",
-      "snippet": "... file Form 1040-NR. U.S. Non-resident Alien Income Tax Return. Deadline: Generally due by the original due date of your return. For example, the 6-month ..."
+      "title": "Reasonable Compensation and S Corporations",
+      "link": "https://waterfronttax.com/blog/s-corporations-reasonable-compensation-requirement",
+      "snippet": "Form 1120S (“U.S. Income Tax Return for an S Corporation”) be treated as wages to the extent the amounts are reasonable compensation for ..."
     },
     {
       "rank": 3,
-      "title": "Filing Taxes In The U.S. As A Nonresident? Here's What You'll ...",
-      "link": "https://j1summertaxback.com/what-documents-do-i-need-to-file-taxes-as-a-nonresident-in-the-u-s/",
-      "snippet": "✓ Nonresident Tax Filing Checklist. Before filing, make sure you have: ☑ Passport and visa information ☑ All entry and exit dates for the U.S. ☑ Forms W ..."
+      "title": "Form 1120-S S-Corp Tax Return Walkthrough | 1120-S | Schedule K-1 | IRS Taxes",
+      "link": "https://www.youtube.com/watch?v=ozzny29yuqk",
+      "snippet": "Learn how to accurately complete IRS Form 1120-S for an S Corporation tax return. Understand how officer compensation, non-deductible expenses, ..."
     },
     {
       "rank": 4,
-      "title": "Form 1040NR | US Nonresident Aliens | Tax Returns | Filing Criteria",
-      "link": "https://www.youtube.com/watch?v=jZWalRq_X1c",
-      "snippet": "2025 Form 1040 Walkthrough: W-2, 1099 Income and NEW Schedule 1-A · 195 Countries State Leaders and Their REAL Origins."
+      "title": "S Corporation Reasonable Compensation: Rules and Risks",
+      "link": "https://barnessaly.com/blog/reasonable-compensation-for-s-corporation-shareholders-rules-risks-documentation-and-practical-planning",
+      "snippet": "The corporation must generally pay the shareholder reasonable compensation for services before treating additional payments as distributions."
     },
     {
       "rank": 5,
-      "title": "How To File Taxes From Previous Years As A Nonresident Alien",
-      "link": "https://j1summertaxback.com/how-to-file-taxes-from-previous-years-as-a-nonresident-alien/",
-      "snippet": "Filing Back Taxes in the U.S. as a Nonresident. Missing a tax deadline ... You can e-file 1040-NR forms from 2020 onward with J1 Summer Tax Back."
+      "title": "Form 1120-S and Schedule K-1, explained — Resources | Tailor Solo",
+      "link": "https://solo.tailorbrands.com/s-corp/form-1120-s",
+      "snippet": "What Form 1120-S reports. The return covers the business's year: revenue, expenses, your salary, and the profit left over. · What the K-1 shows."
     }
   ],
   "peopleAlsoAsk": [
-    "What is the deadline for non-residents to file their US taxes?",
-    "Who needs to file form 1040NR?",
-    "What is the extended due date for form 1040NR?",
-    "Does a non-resident alien need to file a tax return?"
+    "What is included on Schedule K-1 form 1120 S?",
+    "Do I file my K1 with my personal taxes?",
+    "What is considered reasonable income for a S corp?",
+    "What is the difference between 1120S and 1120c?"
   ],
   "relatedKeywords": [],
-  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-tax-return-checklist.md"
+  "publishedPostPath": "posts/form-1120-s-and-schedule-k-1-guide.md"
 }
