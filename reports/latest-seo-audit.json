@@ -1,60 +1,64 @@
 {
-  "generatedAt": "2026-12-10T19:12:43.746Z",
+  "generatedAt": "2026-12-14T10:46:09.647Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "USA",
-    "serviceUrl": "https://abdullahtax.com/business-tax",
-    "keyword": "Form 1120-S S Corporation tax return and Schedule K-1 guide",
-    "searchQuery": "Form 1120-S S Corp tax return Schedule K-1 reasonable compensation",
-    "audience": "US S-Corporation owners and small businesses",
-    "dateIso": "2026-12-10",
+    "jurisdiction": "New Zealand",
+    "serviceUrl": "https://abdullahtax.com/",
+    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
+    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
+    "audience": "New Zealand individuals, contractors, and companies",
+    "dateIso": "2026-12-14",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Reasonable Compensation and S Corporations - baldwinaccountingcpa",
-      "link": "https://baldwinaccountingcpa.com/2018/10/21/reasonable-compensation-and-s-corporations/",
-      "snippet": "The instructions for Form 1120S (“U.S. Income Tax Return for an S Corporation”) be treated as wages to the extent the amounts are reasonable ..."
+      "title": "Individual income tax return - IR3",
+      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3",
+      "snippet": "You need to send us your completed return by 7 July unless you have a tax agent or an extension of time. Getting more time to file your return."
     },
     {
       "rank": 2,
-      "title": "Reasonable Compensation and S Corporations",
-      "link": "https://waterfronttax.com/blog/s-corporations-reasonable-compensation-requirement",
-      "snippet": "Form 1120S (“U.S. Income Tax Return for an S Corporation”) be treated as wages to the extent the amounts are reasonable compensation for ..."
+      "title": "Complete my individual income tax return - IR3",
+      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3/complete-my-individual-income-tax-return---ir3",
+      "snippet": "Send us your return by 7 July unless you have a tax agent or an extension of time. If you cannot complete your return on time you need to apply ..."
     },
     {
       "rank": 3,
-      "title": "Form 1120-S S-Corp Tax Return Walkthrough | 1120-S | Schedule K-1 | IRS Taxes",
-      "link": "https://www.youtube.com/watch?v=ozzny29yuqk",
-      "snippet": "Learn how to accurately complete IRS Form 1120-S for an S Corporation tax return. Understand how officer compensation, non-deductible expenses, ..."
+      "title": "Individual income tax return guide",
+      "link": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1---ir99/ir3g/ir3g-2025.pdf?modified=20260326041116",
+      "snippet": "Situations requiring an IR3 return include: • You left or arrived in New Zealand part-way through the year and earned more than $200 of other."
     },
     {
       "rank": 4,
-      "title": "S Corporation Reasonable Compensation: Rules and Risks",
-      "link": "https://barnessaly.com/blog/reasonable-compensation-for-s-corporation-shareholders-rules-risks-documentation-and-practical-planning",
-      "snippet": "The corporation must generally pay the shareholder reasonable compensation for services before treating additional payments as distributions."
+      "title": "Individual Tax Return (IR3) NZ | Easy, Proven Fixed-Fee Tax Help",
+      "link": "https://taxdoctor.co.nz/individual-tax-return-ir3/",
+      "snippet": "For contractors, sole traders and anyone with untaxed income, we prepare and file your IR3, claim every deduction you are entitled to and deal with Inland ..."
     },
     {
       "rank": 5,
-      "title": "Form 1120-S and Schedule K-1, explained — Resources | Tailor Solo",
-      "link": "https://solo.tailorbrands.com/s-corp/form-1120-s",
-      "snippet": "What Form 1120-S reports. The return covers the business's year: revenue, expenses, your salary, and the profit left over. · What the K-1 shows."
+      "title": "New Zealand - Individual - Tax administration",
+      "link": "https://taxsummaries.pwc.com/new-zealand/individual/tax-administration",
+      "snippet": "Returns (if required) must be filed by 7 July each year, depending on the income type and/or the country of source. An extension of time until ..."
     }
   ],
   "peopleAlsoAsk": [
-    "What is included on Schedule K-1 form 1120 S?",
-    "Do I file my K1 with my personal taxes?",
-    "What is considered reasonable income for a S corp?",
-    "What is the difference between 1120S and 1120c?"
+    "What are the GST rules in New Zealand?",
+    "What is IR4 form NZ?",
+    "How to file GST return in IRD?",
+    "What are the instructions for completing my IR3 form?"
   ],
-  "relatedKeywords": [],
-  "publishedPostPath": "posts/form-1120-s-and-schedule-k-1-guide.md"
+  "relatedKeywords": [
+    "Ir4 2022",
+    "Inland revenue tax return guide",
+    "Download ir3 form 2025"
+  ],
+  "publishedPostPath": "posts/new-zealand-ird-ir3-and-ir4-filing-guide.md"
 }
