@@ -1,42 +1,31 @@
 ---
 title: "New Zealand IRD IR3 and IR4 Income Tax and GST Filing Guide"
-description: "New Zealand IRD IR3 and IR4 income tax and GST filing guide - Learn about deadlines, forms, and filing requirements."
-date: "2026-12-07"
+description: "New Zealand IRD IR3 and IR4 income tax and GST filing guide - Learn how to comply with New Zealand tax laws"
+date: "2026-12-14"
 jurisdiction: "New Zealand"
-keywords: ["New Zealand","IRD","IR3","IR4","income tax","GST","filing","tax returns","deadlines"]
+keywords: ["New Zealand","IRD","IR3","IR4","income tax","GST","filing guide","tax compliance"]
 canonical: "https://abdullahtax.com/blog/new-zealand-ird-ir3-ir4-income-tax-and-gst-filing-guide"
 ---
 
 # New Zealand IRD IR3 and IR4 Income Tax and GST Filing Guide
 
-## Introduction
-This guide provides comprehensive information on New Zealand IRD IR3 and IR4 income tax and GST filing requirements. Whether you are a New Zealand individual, contractor, or company, understanding these deadlines and filing requirements is crucial for compliance. For more resources and support, visit [Abdullah Tax](https://abdullahtax.com/).
+## Overview
+This guide provides a comprehensive overview of the IRD IR3 and IR4 income tax and GST filing requirements for individuals, contractors, and companies in New Zealand for the 2026-27 tax year. The New Zealand Inland Revenue Department (IRD) is the primary tax authority responsible for overseeing tax compliance in the country. This guide is designed to help you understand and comply with the tax laws and filing requirements.
 
-## Key Points to Know
-- **IR3 and IR4 Income Tax Returns**: Standard due date is 7 July following the income year end (31 March).
-- **GST Returns**: Due on the 28th of the month following the end of your GST period, which can be monthly, two-monthly, or six-monthly.
-- **GST Registration**: If your annual turnover exceeds $60,000, you must register for GST. You can register online through the IRD’s myIR portal.
-- **PAYE (Pay As You Earn) for Employers**: If you hire employees, you must file PAYE returns.
-- **Extended Deadlines**: IR4 returns for companies are due on 7 July for self-lodgers, with extended deadlines for tax agents.
-
-## Important Deadlines
-- **IR3 and IR4**: 7 July following the income year end (31 March).
-- **GST**: 28th of the month following the end of your GST period.
-- **Extended IR4 Deadlines**: Typically up to March the following year for tax agents.
-- **GST Agent**: Extended deadlines for tax agents.
+## Key Points
+- **IR3 Filing Requirement**: Individuals need to file an IR3 return if they received more than NZD 341.12 in income that IRD doesn’t know about.
+- **GST Returns**: GST returns and payments are due on May 28, 2027, and June 28, 2027, for periods ending April 30, 2027, and May 31, 2027, respectively.
+- **IR4 Filing**: Companies must file an IR4 return by July 7, 2027, if no tax agent extension of time is used.
 
 ## Practical Checklist
-| Activity                | Steps                                                                 |
-|-------------------------|----------------------------------------------------------------------|
-| Register for GST         | Visit the IRD’s myIR portal and register online.                        |
-| File IR3 and IR4 Returns| Use the IRD’s online filing system or a tax professional.               |
-| File GST Returns         | Use the IRD’s online filing system.                                    |
-| File PAYE Returns        | Use the IRD’s online filing system or a tax professional.              |
-| File IR4J Returns        | File with the IR4.                                                          |
 
-## FAQ
-**Q: When should I file my tax return in NZ?**
-**A:** The standard due date for IR3 and IR4
+| **Step** | **Action** |
+| --- | --- |
+| 1 | Determine your tax filing status (individual or company) |
+| 2 | Obtain your IRD IR3 form and IR4 form from the IRD website |
+| 3 | Report all income sources, including salaries, dividends, and rental income |
+| 4 | Calculate any tax payable and file the IR3 form by the deadline |
+| 5 | File your IR4 form by July 7, 2027, if
 
 <script type="application/ld+json">
 {
@@ -45,34 +34,34 @@ This guide provides comprehensive information on New Zealand IRD IR3 and IR4 inc
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should I file my tax return in NZ?",
-      "answer": {
+      "name": "What are the GST rules in New Zealand?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The standard due date for IR3 and IR4 income tax returns is 7 July following the income year end (31 March). GST returns are due on the 28th of the month following the end of your GST period, which can be monthly, two-monthly, or six-monthly."
+        "text": "In New Zealand, GST (Goods and Services Tax) is a 15% value-added tax applied to most goods and services. GST returns and payments are due on May 28, 2027, and June 28, 2027, for periods ending April 30, 2027, and May 31, 2027, respectively. GST-registered businesses are required to file their GST returns and pay any outstanding GST by these deadlines."
       }
     },
     {
       "@type": "Question",
-      "name": "Who are the persons required to file an income tax return?",
-      "answer": {
+      "name": "What is IR4 form NZ?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All individuals and companies in New Zealand are required to file income tax returns. This includes self-employed individuals, freelancers, contractors, and sole traders."
+        "text": "IR4 is the annual income tax return for companies in New Zealand. It must be filed by July 7, 2027, if no tax agent extension of time is used. The standard filing deadline for 2026-27 income tax returns (IR3, IR4, IR6, IR7) is July 7, 2027, for individuals."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the deadline for filing a GST return?",
-      "answer": {
+      "name": "How to file GST return in IRD?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GST returns must be filed on the 28th of the month following the end of your GST period, which can be monthly, two-monthly, or six-monthly. For companies, the IR4 return is due on 7 July for self-lodgers, with extended deadlines for tax agents."
+        "text": "To file a GST return in IRD, you need to complete the IR4 form by the deadline, which is July 7, 2027, for individuals. Ensure you include all GST-registered businesses in your GST return and pay any outstanding GST by the due date."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I have to pay GST if I earn under $75,000?",
-      "answer": {
+      "name": "What are the instructions for completing my IR3 form?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your annual turnover exceeds $60,000, you must register for GST. For companies, the IR4 return is due on 7 July for self-lodgers, with extended deadlines for tax agents."
+        "text": "To complete your IR3 form, you need to report any income that IRD doesn’t know about. The tax year in New Zealand is from 1 April to 31 March. The standard filing deadline for IR3 is July 7, 2027, if no tax agent extension of time is used. Ensure you include all sources of income and report any changes promptly."
       }
     }
   ]
