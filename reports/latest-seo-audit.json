@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:46:09.647Z",
+  "generatedAt": "2026-12-14T12:02:06.689Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-14",
@@ -22,13 +22,13 @@
       "rank": 1,
       "title": "Individual income tax return - IR3",
       "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3",
-      "snippet": "You need to send us your completed return by 7 July unless you have a tax agent or an extension of time. Getting more time to file your return."
+      "snippet": "File an IR3 if you have income that is not yet taxed. The tax year is from 1 April to 31 March. JAN 28 AIM instalments are due if you file GST ..."
     },
     {
       "rank": 2,
       "title": "Complete my individual income tax return - IR3",
       "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3/complete-my-individual-income-tax-return---ir3",
-      "snippet": "Send us your return by 7 July unless you have a tax agent or an extension of time. If you cannot complete your return on time you need to apply ..."
+      "snippet": "IR3 individual income tax return. JAN 28 AIM instalments are due if you file GST monthly and have a March balance date. New Zealand Government ..."
     },
     {
       "rank": 3,
@@ -40,13 +40,13 @@
       "rank": 4,
       "title": "Individual Tax Return (IR3) NZ | Easy, Proven Fixed-Fee Tax Help",
       "link": "https://taxdoctor.co.nz/individual-tax-return-ir3/",
-      "snippet": "For contractors, sole traders and anyone with untaxed income, we prepare and file your IR3, claim every deduction you are entitled to and deal with Inland ..."
+      "snippet": "NZ businesses must file each year (IR4), along. GST returns, software and support in one fixed monthly fee."
     },
     {
       "rank": 5,
-      "title": "New Zealand - Individual - Tax administration",
-      "link": "https://taxsummaries.pwc.com/new-zealand/individual/tax-administration",
-      "snippet": "Returns (if required) must be filed by 7 July each year, depending on the income type and/or the country of source. An extension of time until ..."
+      "title": "How to File Income Tax Return (IR3)",
+      "link": "https://www.soloapp.nz/how-to-file-income-tax-return/",
+      "snippet": "File your income tax return by 7th July and pay any outstanding tax to the IRD by 7th February of the following year."
     }
   ],
   "peopleAlsoAsk": [
@@ -60,5 +60,5 @@
     "Inland revenue tax return guide",
     "Download ir3 form 2025"
   ],
-  "publishedPostPath": "posts/new-zealand-ird-ir3-and-ir4-filing-guide.md"
+  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-income-tax-and-gst-filing-guide.md"
 }
