@@ -1,64 +1,61 @@
 {
-  "generatedAt": "2026-12-14T16:26:23.920Z",
+  "generatedAt": "2026-12-17T07:38:01.854Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
     "lcp": "N/A"
   },
   "targetTopic": {
-    "jurisdiction": "New Zealand",
+    "jurisdiction": "USA",
     "serviceUrl": "https://abdullahtax.com/",
-    "keyword": "New Zealand IRD IR3 and IR4 income tax and GST filing guide",
-    "searchQuery": "New Zealand IRD IR3 IR4 income tax return GST filing rules",
-    "audience": "New Zealand individuals, contractors, and companies",
-    "dateIso": "2026-12-14",
+    "keyword": "Form 1040-NR non-resident alien US tax return checklist",
+    "searchQuery": "Form 1040-NR non-resident alien US tax return filing checklist deadlines",
+    "audience": "Non-resident individuals with US source income",
+    "dateIso": "2026-12-17",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Individual income tax return - IR3",
-      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3",
-      "snippet": "File an IR3 if you have income that is not yet taxed. The tax year is from 1 April to 31 March. JAN 28 AIM instalments are due if you file GST ..."
+      "title": "Taxation of nonresident aliens | Internal Revenue Service",
+      "link": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens",
+      "snippet": "For a person filing using a calendar year this is generally June 15. File Form 1040-NR at the address shown in the instructions for Form 1040-NR. Extension of ..."
     },
     {
       "rank": 2,
-      "title": "Complete my individual income tax return - IR3",
-      "link": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/individual-income-tax-return---ir3/complete-my-individual-income-tax-return---ir3",
-      "snippet": "IR3 individual income tax return. JAN 28 AIM instalments are due if you file GST monthly and have a March balance date. New Zealand Government ..."
+      "title": "Instructions for Form 1040-NR (2025)",
+      "link": "https://www.irs.gov/instructions/i1040nr",
+      "snippet": "Instructions for Form 1040-NR (2025). U.S. Nonresident Alien Income Tax Return. Section references are to the Internal Revenue Code unless otherwise noted."
     },
     {
       "rank": 3,
-      "title": "Individual income tax return guide",
-      "link": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir1---ir99/ir3g/ir3g-2025.pdf?modified=20260326041116",
-      "snippet": "Situations requiring an IR3 return include: • You left or arrived in New Zealand part-way through the year and earned more than $200 of other."
+      "title": "Form 1040-NR guide for nonresident aliens",
+      "link": "https://www.taxesforexpats.com/articles/non-us-citizens/form-1040-nr.html",
+      "snippet": "April 15, 2026 – if you received US wages subject to income tax withholding, or you have an office or place of business in the US. June 15, 2026 ..."
     },
     {
       "rank": 4,
-      "title": "Individual Tax Return (IR3) NZ | Easy, Proven Fixed-Fee Tax Help",
-      "link": "https://taxdoctor.co.nz/individual-tax-return-ir3/",
-      "snippet": "NZ businesses must file each year (IR4), along. GST returns, software and support in one fixed monthly fee."
+      "title": "About Form 1040-NR, U.S. Nonresident Alien Income Tax Return",
+      "link": "https://www.irs.gov/forms-pubs/about-form-1040-nr",
+      "snippet": "You may need to file Form 1040-NR if you: Were a nonresident alien engaged in a trade or business in the United States."
     },
     {
       "rank": 5,
-      "title": "How to File Income Tax Return (IR3)",
-      "link": "https://www.soloapp.nz/how-to-file-income-tax-return/",
-      "snippet": "File your income tax return by 7th July and pay any outstanding tax to the IRD by 7th February of the following year."
+      "title": "Nonresident Alien Federal Tax Return",
+      "link": "https://vpf.mit.edu/by-topic/tax-filing/nonresident-alien-federal-tax-return",
+      "snippet": "The IRS individual income tax filing deadline (including Form 1040-NR with 8843) is April 15. If April 15 falls on a weekend or holiday (including Patriot's Day ..."
     }
   ],
-  "peopleAlsoAsk": [
-    "What are the GST rules in New Zealand?",
-    "What is IR4 form NZ?",
-    "How to file GST return in IRD?",
-    "What are the instructions for completing my IR3 form?"
-  ],
+  "peopleAlsoAsk": [],
   "relatedKeywords": [
-    "Ir4 2022",
-    "Inland revenue tax return guide",
-    "Download ir3 form 2025"
+    "Form 1040-NR 2023",
+    "Form 1040-NR instructions 2025",
+    "Non resident alien tax filing",
+    "Form 1040-NR 2024 PDF",
+    "Schedule A (Form 1040-NR)"
   ],
-  "publishedPostPath": "posts/new-zealand-ird-ir3-ir4-income-tax-and-gst-filing-guide.md"
+  "publishedPostPath": "posts/form-1040-nr-non-resident-alien-tax-return-checklist.md"
 }
