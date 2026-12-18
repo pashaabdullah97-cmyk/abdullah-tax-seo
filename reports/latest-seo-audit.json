@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:48:50.610Z",
+  "generatedAt": "2026-12-18T09:58:35.485Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-18",
@@ -20,45 +20,41 @@
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Form 1120-S: How to Prepare the S Corp Return and K-1s",
-      "link": "https://taxtrainingacademy.com/tax-blog/form-1120-s/",
-      "snippet": "The S Corp Masterclass covers Form 2553 through Form 1120-S, shareholder basis, reasonable compensation and distributions, with 13 IRS CE hours."
+      "title": "Form 1120-S S Corporation Return CPA Guide 2026",
+      "link": "https://unclekam.com/tax-strategy-blog/form-1120-s-s-corporation-return-cpa-guide-2026/",
+      "snippet": "Reasonable compensation is the single largest audit risk on an S corp return. The IRS expects wages for services rendered. Distributions follow after that ..."
     },
     {
       "rank": 2,
-      "title": "S-corp Tax Preparation: Form 1120-S and K-1s",
-      "link": "https://www.rubricfinancial.com/tax/s-corp",
-      "snippet": "S-corp tax preparation at Rubric Financial covers the federal Form 1120-S, a Schedule K-1 for every shareholder, state S-corp returns and PTET elections, ..."
+      "title": "Form 1120 SS Corporation Return in United States - OpenAccountants",
+      "link": "https://www.openaccountants.com/skills/us-form-1120-s-s-corporation-return",
+      "snippet": "Schedule K-1, stock basis/distributions, 21 percent built-in-gains and excess net passive income taxes, reasonable compensation, shareholder ..."
     },
     {
       "rank": 3,
-      "title": "S-Corporation Tax Returns (Form 1120-S)",
-      "link": "https://gp4tax.com/s-corp-returns.aspx",
-      "snippet": "S-corporation tax returns (Form 1120-S), shareholder K-1s, reasonable compensation and S-election advice from Global Prime Taxation."
+      "title": "S Corporation (1120-S)",
+      "link": "https://support.taxact.com/support/category/9854/s-corporation-1120-s",
+      "snippet": "The way you report the income from your Schedule K-1 on your Federal Form 1040 U.S. Individual Income Tax Return return depends on the type of K-1 received."
     },
     {
       "rank": 4,
-      "title": "Form 1120-S and Schedule K-1: S-Corp Filing Walkthrough",
-      "link": "https://elevatedtaxstrategies.com/tax-planning/s-corp-1120s-filing-walkthrough-k1/",
-      "snippet": "Every corporation with a valid S-corp election must file Form 1120-S for each tax year. This applies even if it had no revenue. The obligation ..."
+      "title": "S-Corp Election: Pros, Cons and Tax Filing Impact (Form 1120-S)",
+      "link": "https://aaptcorp.com/s-corp-election-pros-cons-and-tax-filing-impact-form-1120-s/",
+      "snippet": "Form 1120-S each year and issues Schedule K-1 to shareholders. Working shareholders must be paid reasonable wages through payroll. Schedule K-1 ..."
     },
     {
       "rank": 5,
-      "title": "Form 1120-S Federal S Corporation Guide: S Corp Election",
-      "link": "https://reedcorp.tax/helpful-guides/federal-s-corporation-guide/",
-      "snippet": "Form 1120-S as its annual S corp tax return, issues K-1s to shareholders, and runs S corp payroll for active owners under the reasonable compensation rules. ..."
+      "title": "Corporate Returns for Day Traders in Austin - Reed Corporation CPA Firm",
+      "link": "https://reedcorp.tax/clients/day-traders/austin-cpa-firm/corporate-returns/",
+      "snippet": "The entity itself pays no federal income tax. Instead the trading gains, the deductions, and the character of the income flow out to you on a Schedule K-1 and ..."
     }
   ],
   "peopleAlsoAsk": [
-    "Does form 1120-S contain Schedule K-1?",
-    "What are common K-1 mistakes?",
-    "What are common S corp mistakes to avoid?",
-    "Do you file a K1 with an S corp?"
+    "Do S corporations need a Schedule K-1?",
+    "What is the purpose of Schedule K-1 on form 1120-S?",
+    "Do 1120 tax returns have K1?",
+    "At what level is income from an 1120-S corporation taxed?"
   ],
-  "relatedKeywords": [
-    "Form 1120",
-    "Form 2553",
-    "Form 1065"
-  ],
-  "publishedPostPath": "posts/form-1120-s-s-corporation-tax-guide.md"
+  "relatedKeywords": [],
+  "publishedPostPath": "posts/form-1120-s-s-corporation-tax-return-guide.md"
 }
