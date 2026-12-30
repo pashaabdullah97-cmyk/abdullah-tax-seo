@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T09:58:35.485Z",
+  "generatedAt": "2026-12-30T08:41:04.054Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
-    "date": "2026-12-18",
+    "date": "2026-12-30",
     "mobilePerformanceScore": null,
     "mobileSeoScore": 100,
     "fcp": "N/A",
@@ -11,50 +11,56 @@
   "targetTopic": {
     "jurisdiction": "USA",
     "serviceUrl": "https://abdullahtax.com/business-tax",
-    "keyword": "Form 1120-S S Corporation tax return and Schedule K-1 guide",
-    "searchQuery": "Form 1120-S S Corp tax return Schedule K-1 reasonable compensation",
-    "audience": "US S-Corporation owners and small businesses",
-    "dateIso": "2026-12-18",
+    "keyword": "US LLC Form 5472 and Form 1120 foreign owned filing guide",
+    "searchQuery": "US LLC Form 5472 Form 1120 foreign owned filing requirements penalties",
+    "audience": "Non-US founders with single-member US LLCs",
+    "dateIso": "2026-12-30",
     "targetDomain": "https://abdullahtax.com"
   },
   "topCompetitors": [
     {
       "rank": 1,
-      "title": "Form 1120-S S Corporation Return CPA Guide 2026",
-      "link": "https://unclekam.com/tax-strategy-blog/form-1120-s-s-corporation-return-cpa-guide-2026/",
-      "snippet": "Reasonable compensation is the single largest audit risk on an S corp return. The IRS expects wages for services rendered. Distributions follow after that ..."
+      "title": "Instructions for Form 5472 (12/2026)",
+      "link": "https://www.irs.gov/instructions/i5472",
+      "snippet": "While a foreign-owned U.S. DE has no income tax return filing requirement, it will now be required to file a pro forma Form 1120,"
     },
     {
       "rank": 2,
-      "title": "Form 1120 SS Corporation Return in United States - OpenAccountants",
-      "link": "https://www.openaccountants.com/skills/us-form-1120-s-s-corporation-return",
-      "snippet": "Schedule K-1, stock basis/distributions, 21 percent built-in-gains and excess net passive income taxes, reasonable compensation, shareholder ..."
+      "title": "Form 5472 penalty: avoid $25000 IRS fines",
+      "link": "https://www.taxesforexpats.com/articles/foreign-business/form-5472-penalty.html",
+      "snippet": "Failing to file – or filing late or incomplete – triggers an initial penalty of $25,000 per form, per year. with $25,000 continuation penalties"
     },
     {
       "rank": 3,
-      "title": "S Corporation (1120-S)",
-      "link": "https://support.taxact.com/support/category/9854/s-corporation-1120-s",
-      "snippet": "The way you report the income from your Schedule K-1 on your Federal Form 1040 U.S. Individual Income Tax Return return depends on the type of K-1 received."
+      "title": "Form 5472: Foreign-Owned LLC Rules, $25000 Penalty",
+      "link": "https://yellow.law/blog/form-5472-foreign-owned-llc",
+      "snippet": "Late or incomplete filings cost $25,000 per tax year. The penalty for not filing a complete form on time is $25,000 for each tax year. the ..."
     },
     {
       "rank": 4,
-      "title": "S-Corp Election: Pros, Cons and Tax Filing Impact (Form 1120-S)",
-      "link": "https://aaptcorp.com/s-corp-election-pros-cons-and-tax-filing-impact-form-1120-s/",
-      "snippet": "Form 1120-S each year and issues Schedule K-1 to shareholders. Working shareholders must be paid reasonable wages through payroll. Schedule K-1 ..."
+      "title": "Late Form 5472 Years: Penalty and Catch-Up Cost per Year",
+      "link": "https://cloudacc.com/guides/us/foreign-owners/cost-of-catching-up-missed-years/",
+      "snippet": "Form 1120 late-filing penalty is 5% of the unpaid tax for each month or part of a month, up to 25%, and the minimum for a return more than 60 ..."
     },
     {
       "rank": 5,
-      "title": "Corporate Returns for Day Traders in Austin - Reed Corporation CPA Firm",
-      "link": "https://reedcorp.tax/clients/day-traders/austin-cpa-firm/corporate-returns/",
-      "snippet": "The entity itself pays no federal income tax. Instead the trading gains, the deductions, and the character of the income flow out to you on a Schedule K-1 and ..."
+      "title": "Foreign-Owned Single Member US LLC Tax Filing",
+      "link": "https://www.hcvt.com/alertarticle-Foreign-Owned-Single-Member-US-LLC-Tax-Requirement",
+      "snippet": "Penalties for Late Filing: If Form 5472 is not filed on time or is incomplete, the IRS may impose a $25,000 penalty per form. If the LLC has ..."
     }
   ],
   "peopleAlsoAsk": [
-    "Do S corporations need a Schedule K-1?",
-    "What is the purpose of Schedule K-1 on form 1120-S?",
-    "Do 1120 tax returns have K1?",
-    "At what level is income from an 1120-S corporation taxed?"
+    "What is the penalty for filing form 5472 late?",
+    "Does LLC need to file 5472?",
+    "What is the penalty for late filing form 1120 with the IRS?",
+    "What is form 5472 used for in foreign-owned US LLCs?"
   ],
-  "relatedKeywords": [],
-  "publishedPostPath": "posts/form-1120-s-s-corporation-tax-return-guide.md"
+  "relatedKeywords": [
+    "Form 5472 instructions",
+    "Form 5472 PDF",
+    "Penalty for not filing Form 5472",
+    "Form 5472 filing requirements",
+    "Foreign owned us disregarded entity filing requirements"
+  ],
+  "publishedPostPath": "posts/us-llc-form-5472-and-form-1120-filing-guide.md"
 }
