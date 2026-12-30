@@ -1,50 +1,77 @@
 ---
 title: "US LLC Form 5472 and Form 1120 Foreign Owned Filing Guide"
-description: "Learn how to file Form 5472 and Form 1120 for your US LLC as a foreign owner. Avoid penalties."
-date: "2026-11-26"
+description: "Form 5472 and Form 1120 filing guide for US LLCs owned by foreign persons. Avoid $25,000 penalty."
+date: "2026-12-30"
 jurisdiction: "USA"
-keywords: ["US LLC","Form 5472","Form 1120","foreign owned","filing requirements","penalties"]
+keywords: ["US LLC","Form 5472","Form 1120","foreign owned","tax filing","penalty","non-US founders"]
 canonical: "https://abdullahtax.com/blog/us-llc-form-5472-and-form-1120-foreign-owned-filing-guide"
 ---
 
-## US LLC Form 5472 and Form 1120 Foreign Owned Filing Guide
+# US LLC Form 5472 and Form 1120 Foreign Owned Filing Guide
 
-### Overview
-As a non-US founder with a single-member US LLC, you need to understand the filing requirements for Form 5472 and Form 1120. Form 5472 is a key form for reporting foreign-owned US corporations, while Form 1120 is the main tax return for US corporations. This guide will help you navigate these requirements and avoid penalties.
+## Overview
+A US LLC wholly owned by one foreign person must file Form 5472 annually, even if it is disregarded for income tax purposes. This form is attached to a pro forma Form 1120 and must be filed by April 15 for calendar-year LLCs, with an extension to October 15 via Form 7004. The penalty for not filing a complete form on time is $25,000 per tax year. The form cannot be e-filed and must be mailed or faxed to the IRS.
 
-### Key Points to Know
+### Key Points to Remember
+- **Filing Requirement:** A US LLC wholly owned by one foreign person must file Form 5472 annually.
+- **Filing Deadline:** The filing deadline is April 15 for calendar-year LLCs, with an extension to October 15 via Form 7004.
+- **Penalty:** Failure to file a complete Form 5472 on time incurs a $25,000 penalty per tax year.
+- **Form 5472:** This form is required for foreign-owned single-member LLCs and must be attached to a pro forma Form 1120.
 
-#### Filing Requirements
-- **Form 5472**: This form must be filed by the Form 1120 due date. For calendar-year LLCs, this is April 15, extendable to October 15 with Form 7004. For tax year 2026, the Form 1120 due date is April 15.
-- **Form 1120**: This is the main tax return for the LLC. If you are a foreign-owned single-member LLC, you may need to file a pro forma Form 1120 with Form 5472 attached.
+## Practical Checklist
+- **Form 5472:** Ensure all required information is provided, including the name and address of the foreign-owned U.S. entity.
+- **Form 1120:** Complete all sections of the Form 1120, including items B and E on the first page.
+- **Extensions:** File Form 7004 for extensions if needed.
+- **Penalties:** Be aware of the $25,000 penalty for late filing and ensure all forms are filed on time.
 
-#### Penalties
-- **Initial Penalty**: $25,000 per form for failure to file.
-- **Continuation Penalties**: Additional $25,000 penalties for each 30-day period after 90 days from an IRS notice.
-- **Maximum Penalties**: There is no cap on total penalties, and if an LLC never filed, it could face six-figure penalties regardless of business size.
+### Internal Links
+- [Business Tax](https://abdullahtax.com/business-tax)
+- [Resources](https://abdullahtax.com/resources)
 
-### Practical Checklist
-Here is a quick checklist to ensure compliance:
+## FAQ
+- **What is the penalty for late filing of form 5472?**
+  The penalty for not filing a complete Form 5472 on time is $25,000 per tax year.
+- **Does LLC need to file 5472?**
+  Yes, a US LLC wholly owned by one foreign person must file Form 5472 annually.
+- **What is the penalty for late filing form 112
 
-| **Step** | **Action** |
-| --- | --- |
-| **1** | Determine if your LLC is a foreign-owned single-member entity. |
-| **2** | File Form 5472 by the Form 1120 due date. |
-| **3** | Attach Form 5472 to a pro forma Form 1120 if required. |
-| **4** | Review and correct any errors before filing. |
-| **5** | Monitor your filing status and keep records for at least six years. |
-
-### FAQ
-1. **What is the penalty for not filing Form 5472?**
-   - The initial penalty is $25,000 per form, with additional $25,000 penalties for each 30-day period after 90 days from an IRS notice.
-2. **Does my LLC need to file Form 5472?**
-   - Yes, if you are a foreign-owned single-member LLC, you must file Form 5472 with a pro forma Form 1120.
-3. **What is the late filing penalty for Form 1120?**
-   - There is no specific late filing penalty for Form 1120. However, failure to file Form 5472 can lead to penalties.
-4. **What is the penalty for late filing my LLC taxes with the IRS?**
-   - Penalties can be severe, including $25,000 per form for failure to file and additional penalties for each 30-day period after 90 days from an IRS notice.
-
-### Related Resources
-- [Form 5472 Instructions](https://formllc.in/blog/5472-and-1120-for-foreign-owned-llc)
-- [Foreign-Owned Single Member LLC: Tax & Filing Guide](https://www.taxesforexpats.com/articles/foreign-business/foreign-owned-single-member-llc.html)
-- [How to File Form 5472 & Pro
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the penalty for late filing of form 5472?",
+      "answer": {
+        "@type": "Answer",
+        "text": "The penalty for not filing a complete Form 5472 on time is $25,000 per tax year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does LLC need to file 5472?",
+      "answer": {
+        "@type": "Answer",
+        "text": "A US LLC wholly owned by one foreign person must file Form 5472 annually, even if it is disregarded for income tax purposes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the penalty for late filing form 1120 with the IRS?",
+      "answer": {
+        "@type": "Answer",
+        "text": "There is no specific penalty for late filing Form 1120 with the IRS for foreign-owned single-member LLCs. However, there is a $25,000 penalty for not filing a complete Form 5472 on time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good reason for penalty waiver?",
+      "answer": {
+        "@type": "Answer",
+        "text": "There is no specific reason provided for a penalty waiver for Form 5472 or Form 1120 filings."
+      }
+    }
+  ]
+}
+</script>
