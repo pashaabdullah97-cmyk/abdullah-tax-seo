@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:41:04.054Z",
+  "generatedAt": "2026-12-30T08:45:58.123Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-30",
@@ -22,13 +22,13 @@
       "rank": 1,
       "title": "Instructions for Form 5472 (12/2026)",
       "link": "https://www.irs.gov/instructions/i5472",
-      "snippet": "While a foreign-owned U.S. DE has no income tax return filing requirement, it will now be required to file a pro forma Form 1120,"
+      "snippet": "While a foreign-owned U.S. DE has no income tax return filing requirement, it will now be required to file a pro forma Form 1120, U.S. ..."
     },
     {
       "rank": 2,
       "title": "Form 5472 penalty: avoid $25000 IRS fines",
       "link": "https://www.taxesforexpats.com/articles/foreign-business/form-5472-penalty.html",
-      "snippet": "Failing to file – or filing late or incomplete – triggers an initial penalty of $25,000 per form, per year. with $25,000 continuation penalties"
+      "snippet": "Failing to file – or filing late or incomplete – triggers an initial penalty of $25,000 per form, per year. If the IRS sends a notice and you ..."
     },
     {
       "rank": 3,
@@ -62,5 +62,5 @@
     "Form 5472 filing requirements",
     "Foreign owned us disregarded entity filing requirements"
   ],
-  "publishedPostPath": "posts/us-llc-form-5472-and-form-1120-filing-guide.md"
+  "publishedPostPath": "posts/us-llc-form-5472-and-form-1120-guide.md"
 }
