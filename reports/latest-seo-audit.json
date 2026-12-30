@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:49:18.895Z",
+  "generatedAt": "2026-12-30T09:03:29.951Z",
   "siteAudit": {
     "url": "https://abdullahtax.com",
     "date": "2026-12-30",
@@ -22,36 +22,36 @@
       "rank": 1,
       "title": "Instructions for Form 5472 (12/2026)",
       "link": "https://www.irs.gov/instructions/i5472",
-      "snippet": "The only information required to be completed on Form 1120 is the name and address of the foreign-owned U.S. DE and items B and E on the first ..."
+      "snippet": "While a foreign-owned U.S. DE has no income tax return filing requirement, it will now be required to file a pro forma Form 1120,"
     },
     {
       "rank": 2,
-      "title": "Form 5472: Foreign-Owned LLC Rules, $25000 Penalty",
-      "link": "https://yellow.law/blog/form-5472-foreign-owned-llc",
-      "snippet": "Foreign-owned single-member US LLCs may need to file Form 5472 with a pro forma 1120 every year. Who files, deadlines, the $25000 penalty ..."
+      "title": "Form 5472 penalty: avoid $25000 IRS fines",
+      "link": "https://www.taxesforexpats.com/articles/foreign-business/form-5472-penalty.html",
+      "snippet": "Failing to file – or filing late or incomplete – triggers an initial penalty of $25,000 per form, per year. with $25,000 continuation penalties"
     },
     {
       "rank": 3,
-      "title": "Form 5472 penalty: avoid $25000 IRS fines",
-      "link": "https://www.taxesforexpats.com/articles/foreign-business/form-5472-penalty.html",
-      "snippet": "The penalty under IRC Section 6038A is $25,000 per form, with $25,000 continuation penalties and no statutory cap on the total. Form 5471 ..."
+      "title": "Form 5472 for foreign-owned US LLCs: deadline & $25k penalty",
+      "link": "https://genki.world/guide/partner/form-5472-explained-the-25-000-irs-filing-foreign-owned-us-llcs-cant-skip",
+      "snippet": "The penalty for failing to file Form 5472, filing it late, or filing it with incomplete or incorrect information is $25,000. Per form. Per year."
     },
     {
       "rank": 4,
-      "title": "Foreign-Owned Single Member US LLC Tax Filing",
-      "link": "https://www.hcvt.com/alertarticle-Foreign-Owned-Single-Member-US-LLC-Tax-Requirement",
-      "snippet": "Penalties for Late Filing: If Form 5472 is not filed on time or is incomplete, the IRS may impose a $25,000 penalty per form. If the LLC has ..."
+      "title": "Late Form 5472 Years: Penalty and Catch-Up Cost per Year",
+      "link": "https://cloudacc.com/guides/us/foreign-owners/cost-of-catching-up-missed-years/",
+      "snippet": "A year with a reportable transaction not filed on time can carry a $25,000 penalty per related party ($10,000 for years beginning before 2018), ..."
     },
     {
       "rank": 5,
-      "title": "Foreign Owned LLC Taxes Filing & Compliance",
-      "link": "https://optimizetax.io/foreign-owned-llc-tax-filing/",
-      "snippet": "Importantly, the $25,000 penalty applies to Form 5472, not the 1120 Pro Forma. ... Then you discover Form 5472, 8804, or 1120 requirements when filings are due."
+      "title": "Form 5472 for foreign-owned US LLCs",
+      "link": "https://www.launchese.com/us-llc-non-residents/form-5472",
+      "snippet": "The IRS penalty is $25,000 for each failure to file Form 5472 on time and in the right way, and the same for not keeping the records it needs. A ..."
     }
   ],
   "peopleAlsoAsk": [
     "What is the penalty for late filing of form 5472?",
-    "Does LLC need to file 5472?",
+    "Does LLC need to file form 5472?",
     "What is the penalty for late filing form 1120 with the IRS?",
     "What is a good reason for penalty waiver?"
   ],
@@ -59,8 +59,8 @@
     "Form 5472 instructions",
     "Form 5472 PDF",
     "Penalty for not filing Form 5472",
-    "Form 5472 filing requirements",
-    "Is Form 5472 required if no reportable transactions"
+    "Form 5472 and 1120",
+    "Form 5472 filing requirements"
   ],
-  "publishedPostPath": "posts/us-llc-form-5472-and-form-1120-foreign-owned-filing-guide.md"
+  "publishedPostPath": "posts/us-llc-form-5472-and-form-1120-filing-guide.md"
 }
